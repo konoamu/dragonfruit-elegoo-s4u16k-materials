@@ -12,7 +12,7 @@ The presets target only DragonFruit printer preset `elegoo-saturn-4-ultra-16k-ct
 1. Publish this repository as a public GitHub repository.
 2. Open DragonFruit.
 3. Go to Settings -> Plugins.
-4. Import or install the plugin using the normal GitHub repository URL, for example `https://github.com/<owner>/<repo>`.
+4. Import or install the plugin using the normal GitHub repository URL: `https://github.com/konoamu/dragonfruit-elegoo-s4u16k-materials`.
 5. Do not use a `raw.githubusercontent.com` URL.
 6. Do not upload a ZIP file.
 7. Select the ELEGOO Saturn 4 Ultra 16K CTB printer profile.
@@ -23,8 +23,9 @@ DragonFruit may show an unverified plugin warning for third-party repositories. 
 ## Contents
 
 - `dragonfruit-plugin.json` is the DragonFruit plugin manifest.
-- Material presets are embedded inline in the manifest through `materialPresets`.
-- No separate import-only material JSON file is required.
+- `dragonfruit-plugin.json` uses `materialPresetPaths`, matching the official `Open-Resin-Alliance/df-plugin-sirayatech` material profile layout.
+- `materials/elegoo/saturn-4-ultra-16k.json` contains the two ELEGOO material presets.
+- No ZIP file or raw GitHub URL is required.
 
 ## Presets
 
